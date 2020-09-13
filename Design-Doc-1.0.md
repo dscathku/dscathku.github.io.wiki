@@ -9,6 +9,8 @@
 - banner
 - about us
 
+### Our aim / purpose [Mahika, Oshi]
+
 ### Projects (TBD)
 
 ### Our team
@@ -17,12 +19,12 @@
 ### Contacts
 - should be in footer
 
-## Delegation
+## Job Delegation
 ### Design
-Albert (content creation)
+- Albert (content creation)
+- Hazel (design)
 
 ### Coding
 - Bevan (anything)
 - Jasper (learning js)
 - Siddharth (learning js)
-
