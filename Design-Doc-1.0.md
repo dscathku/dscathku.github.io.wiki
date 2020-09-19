@@ -1,3 +1,10 @@
+## Purpose
+- introduce what hku dsc is (our origins, our aim and purpose)
+- show upcoming events
+- showcase past / ongoing projects
+- display team roster
+- methods to contact us
+
 ## Components
 ### Navbar 
 - Fixed to top of page
