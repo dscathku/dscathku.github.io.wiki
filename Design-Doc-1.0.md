@@ -5,28 +5,6 @@
 - display team roster
 - methods to contact us
 
-## Components
-### Navbar 
-- Fixed to top of page
-- Anchor tags (when clicked, scroll to that section)
-
-### Upcoming events
-- carousel
-
-### Jumbotron
-- banner
-- about us
-
-### Our aim / purpose
-
-### Projects (TBD)
-
-### Our team
-- a bunch of profile photos, names, and roles
-
-### Contacts
-- should be in footer
-
 ## Job Delegation
 ### Design
 - Albert (content creation)
