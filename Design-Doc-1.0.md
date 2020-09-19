@@ -11,12 +11,13 @@
 - Anchor tags (when clicked, scroll to that section)
 
 ### Upcoming events
+- carousel
 
 ### Jumbotron
 - banner
 - about us
 
-### Our aim / purpose [Mahika, Oshi]
+### Our aim / purpose
 
 ### Projects (TBD)
 
@@ -30,8 +31,10 @@
 ### Design
 - Albert (content creation)
 - Hazel (design)
+- Mahika
 
 ### Coding
 - Bevan (anything)
 - Jasper (learning js)
 - Siddharth (learning js)
+- Oshi (learning js)
